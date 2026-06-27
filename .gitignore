@@ -1,0 +1,25 @@
+# Data files — large CSVs, don't commit
+data/
+
+# Model files — downloaded from ModelScope, don't commit
+models/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Claude internal files
+.claude/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# OS junk
+.DS_Store
+Thumbs.db
